@@ -53,13 +53,26 @@ if page == "Overview":
     a.metric("Customer records", f"{len(df):,}")
     b.metric("Input features", f"{X.shape[1]}")
     c.metric("Observed churn", f"{(y == 'Yes').mean():.1%}")
-    d.metric("Selected model", "Logistic Regression")
+    d.markdown("""
+    <div style="
+        background: rgba(128,128,128,.08);
+        padding: 13px 16px;
+        border-radius: 12px;
+        height: 100px;
+    ">
+        <div style="font-size:14px; margin-bottom:8px;">
+            Selected model
+        </div>
+        <div style="font-size:20px; font-weight:400;">
+            Logistic Regression
+        </div>
+    </div>
+    """, unsafe_allow_html=True)
     st.markdown("#### What this project demonstrates")
     cols = st.columns(3)
     cols[0].markdown("**01 · Data**\n\nCleaning, quality checks, and exploratory data analysis.")
     cols[1].markdown("**02 · Machine learning**\n\nPreprocessing, stratified split, model comparison, and hyperparameter tuning.")
     cols[2].markdown("**03 · Evaluation**\n\nTest-set metrics, confusion matrix, ROC-AUC, and an interactive prediction.")
-    st.info("Demo tip: move through the sidebar sections in order. The full walkthrough is designed for about 6 minutes.")
 
 elif page == "Explore the Data":
     st.subheader("Dataset & exploratory data analysis")
