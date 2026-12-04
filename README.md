@@ -2,6 +2,10 @@
 
 An interactive Streamlit showcase for the CSD302 Machine Learning course project. The app walks through the IBM Telco Customer Churn dataset, exploratory analysis, preprocessing, model comparison, evaluation, and a live customer churn prediction.
 
+## 🚀 Live Demo
+
+[**Click here to launch the Streamlit App**](https://telecom-customer-churn-prediction-azim.streamlit.app)
+
 ## Features
 - Dataset overview and churn distribution
 - EDA charts for contract type, tenure, and monthly charges
